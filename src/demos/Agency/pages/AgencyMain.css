@@ -1,0 +1,51 @@
+.agency-theme {
+  --agency-primary: #667eea;
+  --agency-secondary: #764ba2;
+}
+
+.agency-service-card {
+  text-align: center;
+  padding: 2.5rem 2rem;
+  background: white;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-base);
+  border: 2px solid transparent;
+}
+
+.agency-service-card:hover {
+  box-shadow: var(--shadow-xl);
+  transform: translateY(-10px);
+  border-color: var(--agency-primary);
+}
+
+.agency-service-icon {
+  color: var(--agency-primary);
+  margin-bottom: 1.5rem;
+  display: flex;
+  justify-content: center;
+  transition: all var(--transition-base);
+}
+
+.agency-service-card:hover .agency-service-icon {
+  transform: scale(1.1);
+}
+
+.agency-service-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: var(--neutral-900);
+}
+
+.agency-service-description {
+  font-size: 1rem;
+  color: var(--neutral-600);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .agency-service-card {
+    padding: 2rem 1.5rem;
+  }
+}

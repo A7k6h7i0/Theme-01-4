@@ -1,0 +1,123 @@
+.restaurant-theme {
+  --restaurant-primary: #ff6b6b;
+  --restaurant-secondary: #2d3436;
+}
+
+.restaurant-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 3rem;
+}
+
+.restaurant-feature {
+  text-align: center;
+  color: white;
+}
+
+.restaurant-feature-icon {
+  color: var(--restaurant-primary);
+  margin-bottom: 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.restaurant-feature-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: white;
+}
+
+.restaurant-feature-description {
+  font-size: 1.125rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.review-card {
+  background: white;
+  padding: 2rem;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  transition: all var(--transition-base);
+}
+
+.review-card:hover {
+  box-shadow: var(--shadow-xl);
+  transform: translateY(-5px);
+}
+
+.review-rating {
+  display: flex;
+  gap: 0.25rem;
+  margin-bottom: 1rem;
+}
+
+.review-text {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: var(--neutral-700);
+  margin-bottom: 1.5rem;
+  font-style: italic;
+}
+
+.review-author {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.review-author img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+}
+
+.review-author span {
+  font-weight: 600;
+  color: var(--neutral-900);
+}
+
+.restaurant-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.restaurant-info-card {
+  text-align: center;
+  padding: 2.5rem;
+  background: var(--neutral-50);
+  border-radius: var(--radius-xl);
+  transition: all var(--transition-base);
+}
+
+.restaurant-info-card:hover {
+  background: white;
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-5px);
+}
+
+.restaurant-info-card svg {
+  margin: 0 auto 1rem;
+}
+
+.restaurant-info-card h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: var(--neutral-900);
+}
+
+.restaurant-info-card p {
+  font-size: 1.125rem;
+  color: var(--neutral-600);
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+  .restaurant-features,
+  .restaurant-info {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,32 @@
+.ecommerce-theme {
+  --ecommerce-primary: #d63031;
+}
+
+.ecommerce-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.ecommerce-feature {
+  text-align: center;
+  padding: 2rem;
+  background: white;
+  border-radius: var(--radius-xl);
+}
+
+.ecommerce-feature-icon {
+  color: var(--ecommerce-primary);
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: center;
+}
+
+.ecommerce-feature h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.ecommerce-feature p {
+  color: var(--neutral-600);
+}

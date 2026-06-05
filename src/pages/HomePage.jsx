@@ -82,14 +82,14 @@ const HomePage = () => {
       color: '#6c5ce7',
       image: 'https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&q=80'
     },
-    {
+      {
       id: 'education',
       title: 'Education',
       description: 'Learning platforms and course offerings',
       icon: GraduationCap,
       path: '/demo/education',
       color: '#a29bfe',
-      image: 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&q=80'
+      image: 'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=80'
     },
     {
       id: 'law',
@@ -298,7 +298,7 @@ const HomePage = () => {
             'https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=80',
             'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80',
             'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=800&q=80',
-            'https://images.unsplash.com/photo-1600607688960-e095ff9d65ed?w=800&q=80'
+            'https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=800&q=80'
           ].map((img, index) => (
             <motion.div
               key={index}

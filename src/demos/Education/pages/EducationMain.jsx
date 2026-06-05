@@ -17,9 +17,9 @@ const EducationMain = () => {
   ]
 
   const courses = [
-    { title: 'Web Development', description: 'Master modern web technologies', image: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=80', price: '$299' },
+    { title: 'Web Development', description: 'Master modern web technologies', image: 'https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800&q=80', price: '$299' },
     { title: 'Data Science', description: 'Analytics and machine learning', image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80', price: '$399' },
-    { title: 'Digital Marketing', description: 'Grow your online presence', image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80', price: '$249' }
+    { title: 'Digital Marketing', description: 'Grow your online presence', image: 'https://images.unsplash.com/photo-1556740749-887f6717d7e4?w=800&q=80', price: '$249' }
   ]
 
   return (
@@ -29,7 +29,7 @@ const EducationMain = () => {
         title="Learn Without Limits"
         subtitle="Online Education Platform"
         description="Access world-class courses from industry experts anytime, anywhere"
-        image="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1920&q=80"
+        image="https://images.unsplash.com/photo-1513258496099-48168024aec0?w=1920&q=80"
         buttons={[{ label: 'Browse Courses', variant: 'white', size: 'xl' }]}
       />
       <Section title="Featured Courses" subtitle="Popular Programs" background="white">
